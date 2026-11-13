@@ -223,10 +223,6 @@
 
   virtualisation.incus.enable = true;
 
-  # Open ports in the firewall.
-  # Trust incus interface for VM stuff
-  # networking.firewall.allowedTCPPorts = [ ... ];
-  # networking.firewall.allowedUDPPorts = [ ... ];
   networking = {
     firewall = {
       enable = true;
