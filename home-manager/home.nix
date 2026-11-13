@@ -15,6 +15,7 @@
     brightnessctl
     dig
     discord
+    fastfetch
     ffmpeg_6
     fish
     git
