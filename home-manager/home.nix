@@ -22,7 +22,7 @@
     grim
     incus
     jq
-    nodejs_22
+    nodejs_26
     postman
     prismlauncher
     python3
