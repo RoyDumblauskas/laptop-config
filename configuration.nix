@@ -84,7 +84,7 @@
         "Galaxy S6 2279" = {
           pskRaw = "ext:mobileHotspot";
         };
-        "d fam google" = {
+        "dumblauskas" = {
           pskRaw = "ext:home";
         };
         "PumpingStationOne" = {
