@@ -23,6 +23,7 @@
     incus
     jq
     nodejs_26
+    ollama
     postman
     prismlauncher
     python3
