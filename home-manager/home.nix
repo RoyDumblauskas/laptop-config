@@ -13,6 +13,7 @@
   home.packages = with pkgs; [
     age
     brightnessctl
+    btop
     dig
     discord
     fastfetch
